@@ -131,12 +131,7 @@ npm test
 
 
 
-## 👨‍💻 Author
 
-**Shreyanshu**
-- LinkedIn: [linkedin.com/in/shreyanshu-992449271](https://www.linkedin.com/in/shreyanshu-992449271/)
-- GitHub: [github.com/SHREYANSHU](https://github.com/shreyanshu005)
-- Email: shreyanshu005@gmail.com
 
 ---
 
